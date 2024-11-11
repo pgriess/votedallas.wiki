@@ -1,6 +1,10 @@
 # References
 * [Charter of the City of Dallas](https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893)
 * [Historical Election Results](https://www.dallascountyvotes.org/election-results/historical/)
+* [Dallas City Secretary's Elections Page](https://dallascityhall.com/government/citysecretary/elections/Pages/elections.aspx)
+
+# Contacts
+* [elections@dallascityhall.com](mailto://elections@dallascityhall.com) -- Dallas City Secretary's elections office
 
 # How to
 ## Where can I find the full text for a specific ordinance?
